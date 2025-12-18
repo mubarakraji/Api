@@ -20,6 +20,7 @@ async function probe(url: string, timeout = 5000) {
       statusText: res.statusText,
       duration,
     };
+    
   } catch (err: unknown) {
     clearTimeout(id);
     const duration = Date.now() - start;
